@@ -4,6 +4,8 @@ I like distributed systems and protocols, database internals and systems program
 
 I use Zig and Rust.
 
-working here on [LevelDB in Zig](https://github.com/leviathanbeak/levelzdb)
+With Repyh Labs, delivering [delta network](https://delta.network/en/).
 
-And with Repyh Labs, delivering [delta network](https://delta.network/en/).
+My personal projects are at [bitrot industries](https://github.com/bitrot-industries).
+
+
